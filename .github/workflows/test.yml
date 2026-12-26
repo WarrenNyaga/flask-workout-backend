@@ -1,5 +1,5 @@
 name: Tests
-
+[https://github.com/WarrenNyaga/flask-workout-backend/actions/workflows/test.yml/badge.svg]
 on:
   push:
     branches: [main]
