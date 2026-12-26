@@ -1,6 +1,8 @@
-# Full Auth Flask Backend - Productivity App
+# Workout Tracker API
 
-A secure RESTful Flask API designed for task management and productivity tracking. This application features JWT-based authentication, user password hashing, and user-scoped resource management (CRUD) with pagination.
+[https://github.com/WarrenNyaga/flask-workout-backend/actions/workflows/test.yml/badge.svg]
+
+A RESTful Flask API backend for logging workouts, tracking exercises, and managing user accounts with JWT authentication, password hashing, and SQLAlchemyA RESTful Flask API backend for logging workouts, tracking exercises, and managing user accounts with JWT authentication, password hashing, and SQLAlchemy.
 
 ---
 
